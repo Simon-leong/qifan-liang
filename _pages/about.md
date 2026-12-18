@@ -567,8 +567,9 @@ My long-term goal is **seamless interaction between physical humans and digital 
 
 <div class="news-box">
   <ul class="news-list">
+    <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 One paper accepted to <strong>ICLR 2027</strong>. Thanks to all co-authors!</li>
     <li><span class="news-date"><em>2026.09</em></span> 🎉🎉 Three papers submitted to <strong>ICLR 2027</strong>. Thanks to all co-authors!</li>
-    <li><span class="news-date"><em>2026.07</em></span> 🎤 I presented TED-TTS at <img src="images/acl_logo.svg" style="height:14px; vertical-align:middle; margin: 0 2px;"> <strong>ACL 2026</strong> (online).</li>
+    <li><span class="news-date"><em>2026.07</em></span> 🎤 I presented TED-TTS at <img src="images/acl_logo.svg" style="height:14px; vertical-align:middle; margin: 0 2px;"> <strong>ACL 2026</strong> in California.</li>
     <li><span class="news-date"><em>2026.04</em></span> 🎉🎉 One paper accepted to <img src="images/acl_logo.svg" style="height:14px; vertical-align:middle; margin: 0 2px;"> <strong>ACL 2026</strong>, <span style="color:#ca6f6f;font-weight:600;">nominated for Oral by SAC (Scores: 9/10)</span>. Thanks to all co-authors!</li>
     <li><span class="news-date"><em>2026.01</em></span> 🎤 I presented our surgical desmoking paper at <img src="images/new/AAAI-26_logo.png" style="height:14px; vertical-align:middle; margin: 0 2px;"> <strong>AAAI 2026</strong> in Singapore.</li>
     <li><span class="news-date"><em>2026.01</em></span> 🤝 I started collaborating with Prof. <a href="https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan">Yixuan Yuan</a>'s <strong>AIM Group</strong> at <strong>The Chinese University of Hong Kong</strong> on surgical video restoration and surgical intent reasoning.</li>
@@ -626,7 +627,7 @@ My long-term goal is **seamless interaction between physical humans and digital 
       <strong>Sound and Music Computing Lab, National University of Singapore</strong><br>
       <em>2025.11 – Present · Singapore</em><br>
       Student Researcher at <a href="https://smcnus.comp.nus.edu.sg/"><em>SMC Lab</em></a>, advised by Prof. <a href="https://www.comp.nus.edu.sg/cs/people/wangye/"><em>Ye Wang</em></a>
-        <div class="exp-focus">Building digital humans that communicate through expressive speech (ACL 2026), personalized speech-driven 3D gestures (IEEE TMM), and expert-aligned agents that assess human communication in presentations (ICLR 2027).</div>
+        <div class="exp-focus">Building digital humans that communicate through expressive speech (ACL 2026), personalized speech-driven 3D gestures (IEEE TMM), and expert-aligned agents that assess human communication in presentations (arXiv).</div>
     </div>
   </div>
 
@@ -639,7 +640,7 @@ My long-term goal is **seamless interaction between physical humans and digital 
       <strong>AIM Group, The Chinese University of Hong Kong × Wuhan University</strong><br>
       <em>2026.01 – 2026.09 · Remote</em><br>
       Student Researcher in collaboration with Prof. <a href="https://www.ee.cuhk.edu.hk/en-gb/people/academic-staff/professors/prof-yixuan-yuan"><em>Yixuan Yuan</em></a>'s AIM Group (CUHK), advised by Prof. <a href="https://dblp.org/pid/62/302-2.html"><em>Zhen Han</em></a> and Prof. <a href="https://cs.whu.edu.cn/info/1019/2495.htm"><em>Zhongyuan Wang</em></a> (WHU)
-<div class="exp-focus">Understanding how surgical teams interact by restoring clear operating scenes under smoke, splash, blur and uneven lighting (ICLR 2027), and inferring the intent behind surgical maneuvers and the coordination among team members (ICLR 2027).</div>
+<div class="exp-focus">Understanding how surgical teams interact by restoring clear operating scenes under smoke, splash, blur and uneven lighting (ICLR 2027), and inferring the intent behind surgical maneuvers and the coordination among team members (arXiv).</div>
     </div>
   </div>
 
@@ -685,46 +686,9 @@ My long-term goal is **seamless interaction between physical humans and digital 
       </i><br>
       A unified dataset and benchmark suite for all-in-one surgical video restoration: a 44K-frame paired training set synthesized from the physical formation of each degradation, a 10K-frame real-world test set covering 6 surgery types and 10 organs, and a benchmark of 15 restoration methods that provides a practical foundation for future surgical restoration.
       <br>
-      <b><i style="color:#83a1c7;">ICLR 2027 (Under Review) &nbsp;</i></b>
-      <a href="#" class="pub-review-link" role="button"><em>[paper]</em></a>
+      <b><i style="color:#83a1c7;">ICLR 2027 &nbsp;</i></b>
+      <a href="https://drive.google.com/file/d/1hOb0AaA2N4gY2SaSs5oJ39dg26oidp9Z/view?usp=sharing" target="_blank"><em>[paper]</em></a>
       <a href="https://simon-leong.github.io/SurgOmni_website/" target="_blank"><em>[website]</em></a>
-    </div>
-  </div>
-</div>
-
-<div class="publication-card pub-card--conference" data-category="all">
-  <div style="display: flex; align-items: center;">
-    <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
-      <img src="images/new/aimpact.jpg" alt="AIMPACT" style="width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
-    </div>
-    <div>
-      <strong>AIMPACT: An Evidence-Grounded Multi-Agent Framework for Automated Presentation Assessment</strong><br>
-      <i style="font-size: 13px;">
-        <span class="au-me">Qifan Liang</span><sup class="eq-contrib">*</sup>, N Ang<sup class="eq-contrib">*</sup>, Z Wang, S Luan, B Yuen, <span class="au-corr">Ye Wang<sup>†</sup></span>
-      </i><br>
-      An evidence-to-judgment multi-agent framework that coordinates seven specialist agents over traceable multimodal evidence through reliability-guided graph collaboration, with RC-MEPO, a reinforcement learning strategy that aligns rubric-based judgments with confidence-weighted expert preferences and achieves the strongest expert alignment among MLLMs.
-      <br>
-      <b><i style="color:#83a1c7;">ICLR 2027 (Under Review) &nbsp;</i></b>
-      <a href="#" class="pub-review-link" role="button"><em>[paper]</em></a>
-      <a href="https://simon-leong.github.io/AIMPACT_website/" target="_blank"><em>[website]</em></a>
-    </div>
-  </div>
-</div>
-
-<div class="publication-card pub-card--conference" data-category="all">
-  <div style="display: flex; align-items: center;">
-    <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
-      <img src="images/new/surgintent.jpg" alt="SurgIntent" style="width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
-    </div>
-    <div>
-      <strong>Towards Higher-Level Surgical Intelligence: A Comprehensive Benchmark and Multi-Agent Framework for Surgical Intent Understanding</strong><br>
-      <i style="font-size: 13px;">
-        P Hao, S Li, Y Li, …, J Hao, <span class="au-me">Qifan Liang</span>, Z Kou, …, Yixuan Yuan, <span class="au-corr">L Zhu<sup>†</sup></span>
-      </i><br>
-A benchmark for understanding the intent behind surgical maneuvers across anatomical, functional, coordinative and prospective dimensions. The proposed SurgIntent-Agent combines visual evidence with retrieved surgical knowledge and probes the video to verify its hypotheses, achieving 67.62%
-accuracy and outperforming the strongest general-purpose MLLM by 10.3%.
-      <br>
-      <b><i style="color:#83a1c7;">ICLR 2027 (Under Review) &nbsp;</i></b>
     </div>
   </div>
 </div>
@@ -773,6 +737,41 @@ Categorizes surgical smoke into Diffusion and Ambient types based on temporal mo
   </div>
 </div>
 
+<div class="publication-card pub-card--conference" data-category="all">
+  <div style="display: flex; align-items: center;">
+    <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
+      <img src="images/new/aimpact.jpg" alt="AIMPACT" style="width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
+    </div>
+    <div>
+      <strong>AIMPACT: An Evidence-Grounded Multi-Agent Framework for Automated Presentation Assessment</strong><br>
+      <i style="font-size: 13px;">
+        <span class="au-me">Qifan Liang</span><sup class="eq-contrib">*</sup>, N Ang<sup class="eq-contrib">*</sup>, Z Wang, S Luan, B Yuen, <span class="au-corr">Ye Wang<sup>†</sup></span>
+      </i><br>
+      An evidence-to-judgment multi-agent framework that coordinates seven specialist agents over traceable multimodal evidence through reliability-guided graph collaboration, with RC-MEPO, a reinforcement learning strategy that aligns rubric-based judgments with confidence-weighted expert preferences and achieves the strongest expert alignment among MLLMs.
+      <br>
+      <b><i style="color:#83a1c7;">arXiv &nbsp;</i></b>
+    </div>
+  </div>
+</div>
+
+<div class="publication-card pub-card--conference" data-category="all">
+  <div style="display: flex; align-items: center;">
+    <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
+      <img src="images/new/surgintent.jpg" alt="SurgIntent" style="width: 320px; height: 180px; object-fit: contain; display: block; margin: 0 auto;">
+    </div>
+    <div>
+      <strong>Towards Higher-Level Surgical Intelligence: A Comprehensive Benchmark and Multi-Agent Framework for Surgical Intent Understanding</strong><br>
+      <i style="font-size: 13px;">
+        P Hao, S Li, Y Li, …, J Hao, <span class="au-me">Qifan Liang</span>, Z Kou, …, Yixuan Yuan, <span class="au-corr">L Zhu<sup>†</sup></span>
+      </i><br>
+A benchmark for understanding the intent behind surgical maneuvers across anatomical, functional, coordinative and prospective dimensions. The proposed SurgIntent-Agent combines visual evidence with retrieved surgical knowledge and probes the video to verify its hypotheses, achieving 67.62%
+accuracy and outperforming the strongest general-purpose MLLM by 10.3%.
+      <br>
+      <b><i style="color:#83a1c7;">arXiv &nbsp;</i></b>
+    </div>
+  </div>
+</div>
+
 <div class="publication-card pub-card--journal" data-category="all">
   <div style="display: flex; align-items: center;">
     <div class="pub-media-rotator" data-interval="4000" style="position: relative; width: 320px; height: 180px; margin-right: 20px; border-radius: 8px; overflow: hidden; flex: 0 0 auto;">
@@ -815,32 +814,14 @@ Categorizes surgical smoke into Diffusion and Ambient types based on temporal mo
 <div id="full-publications" class="publication-view" data-publication-view="list" hidden>
   <ul class="full-publication-list">
     <li>
-      <span class="pub-list-badge">ICLR 2027 · Under Review</span>
+      <span class="pub-list-badge">ICLR 2027</span>
       <span class="pub-list-title">SurgOmni: Towards All-in-One Surgical Video Restoration</span><br>
       <span class="pub-list-authors">
         <span class="au-me">Qifan Liang</span><sup class="eq-contrib">*</sup>, J Lyu<sup class="eq-contrib">*</sup>, J Li<sup class="eq-contrib">*</sup>, S Li<sup class="eq-contrib">*</sup>, …, J Hao, <span class="au-corr">Zhen Han<sup>†</sup></span>, Yixuan Yuan, Zhongyuan Wang.
       </span>
       <span class="pub-list-links">
-        <a href="#" class="pub-review-link" role="button">[paper]</a>
+        <a href="https://drive.google.com/file/d/1hOb0AaA2N4gY2SaSs5oJ39dg26oidp9Z/view?usp=sharing" target="_blank">[paper]</a>
         <a href="https://simon-leong.github.io/SurgOmni_website/" target="_blank">[website]</a>
-      </span>
-    </li>
-    <li>
-      <span class="pub-list-badge">ICLR 2027 · Under Review</span>
-      <span class="pub-list-title">AIMPACT: An Evidence-Grounded Multi-Agent Framework for Automated Presentation Assessment</span><br>
-      <span class="pub-list-authors">
-        <span class="au-me">Qifan Liang</span><sup class="eq-contrib">*</sup>, N Ang<sup class="eq-contrib">*</sup>, Z Wang, S Luan, B Yuen, <span class="au-corr">Ye Wang<sup>†</sup></span>.
-      </span>
-      <span class="pub-list-links">
-        <a href="#" class="pub-review-link" role="button">[paper]</a>
-        <a href="https://simon-leong.github.io/AIMPACT_website/" target="_blank">[website]</a>
-      </span>
-    </li>
-    <li>
-      <span class="pub-list-badge">ICLR 2027 · Under Review</span>
-      <span class="pub-list-title">Towards Higher-Level Surgical Intelligence: A Comprehensive Benchmark and Multi-Agent Framework for Surgical Intent Understanding</span><br>
-      <span class="pub-list-authors">
-        P Hao, S Li, Y Li, …, J Hao, <span class="au-me">Qifan Liang</span>, Z Kou, …, Yixuan Yuan, <span class="au-corr">L Zhu<sup>†</sup></span>.
       </span>
     </li>
     <li>
@@ -869,6 +850,20 @@ Categorizes surgical smoke into Diffusion and Ambient types based on temporal mo
         <a href="https://arxiv.org/abs/2512.02780" target="_blank">[arXiv]</a>
         <a href="https://simon-leong.github.io/STSVD/" target="_blank">[website]</a>
         <a href="https://github.com/Simon-leong/STSVD" target="_blank">[code]</a>
+      </span>
+    </li>
+    <li>
+      <span class="pub-list-badge">arXiv</span>
+      <span class="pub-list-title">AIMPACT: An Evidence-Grounded Multi-Agent Framework for Automated Presentation Assessment</span><br>
+      <span class="pub-list-authors">
+        <span class="au-me">Qifan Liang</span><sup class="eq-contrib">*</sup>, N Ang<sup class="eq-contrib">*</sup>, Z Wang, S Luan, B Yuen, <span class="au-corr">Ye Wang<sup>†</sup></span>.
+      </span>
+    </li>
+    <li>
+      <span class="pub-list-badge">arXiv</span>
+      <span class="pub-list-title">Towards Higher-Level Surgical Intelligence: A Comprehensive Benchmark and Multi-Agent Framework for Surgical Intent Understanding</span><br>
+      <span class="pub-list-authors">
+        P Hao, S Li, Y Li, …, J Hao, <span class="au-me">Qifan Liang</span>, Z Kou, …, Yixuan Yuan, <span class="au-corr">L Zhu<sup>†</sup></span>.
       </span>
     </li>
     <li>
@@ -915,7 +910,7 @@ Categorizes surgical smoke into Diffusion and Ambient types based on temporal mo
 
 - Conference Reviewer: AAAI 2026, NeurIPS 2026, AAAI 2027, ICLR 2027
 - Presenter, AAAI Conference on Artificial Intelligence (AAAI 2026), Singapore, Jan 2026
-- Presenter, Annual Meeting of the Association for Computational Linguistics (ACL 2026), Online, Jul 2026
+- Presenter, Annual Meeting of the Association for Computational Linguistics (ACL 2026), California, Jul 2026
 - Conference Participant, China Computer Federation (CCF) Computer Networking Conference, Wenzhou, China, 2023
 - Conference Participant, Intelligent Transportation Networking and Telematics Yongjia Forum, Yongjia, China, 2023
 
