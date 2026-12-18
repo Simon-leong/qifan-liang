@@ -568,7 +568,6 @@ My long-term goal is **seamless interaction between physical humans and digital 
 <div class="news-box">
   <ul class="news-list">
     <li><span class="news-date"><em>2026.12</em></span> 🎉🎉 One paper accepted to <strong>ICLR 2027</strong>. Thanks to all co-authors!</li>
-    <li><span class="news-date"><em>2026.09</em></span> 🎉🎉 Three papers submitted to <strong>ICLR 2027</strong>. Thanks to all co-authors!</li>
     <li><span class="news-date"><em>2026.07</em></span> 🎤 I presented TED-TTS at <img src="images/acl_logo.svg" style="height:14px; vertical-align:middle; margin: 0 2px;"> <strong>ACL 2026</strong> in California.</li>
     <li><span class="news-date"><em>2026.04</em></span> 🎉🎉 One paper accepted to <img src="images/acl_logo.svg" style="height:14px; vertical-align:middle; margin: 0 2px;"> <strong>ACL 2026</strong>, <span style="color:#ca6f6f;font-weight:600;">nominated for Oral by SAC (Scores: 9/10)</span>. Thanks to all co-authors!</li>
     <li><span class="news-date"><em>2026.01</em></span> 🎤 I presented our surgical desmoking paper at <img src="images/new/AAAI-26_logo.png" style="height:14px; vertical-align:middle; margin: 0 2px;"> <strong>AAAI 2026</strong> in Singapore.</li>
@@ -749,7 +748,7 @@ Categorizes surgical smoke into Diffusion and Ambient types based on temporal mo
       </i><br>
       An evidence-to-judgment multi-agent framework that coordinates seven specialist agents over traceable multimodal evidence through reliability-guided graph collaboration, with RC-MEPO, a reinforcement learning strategy that aligns rubric-based judgments with confidence-weighted expert preferences and achieves the strongest expert alignment among MLLMs.
       <br>
-      <b><i style="color:#83a1c7;">arXiv &nbsp;</i></b>
+      <b><i style="color:#83a1c7;">arXiv (Under Review) &nbsp;</i></b>
     </div>
   </div>
 </div>
@@ -767,7 +766,7 @@ Categorizes surgical smoke into Diffusion and Ambient types based on temporal mo
 A benchmark for understanding the intent behind surgical maneuvers across anatomical, functional, coordinative and prospective dimensions. The proposed SurgIntent-Agent combines visual evidence with retrieved surgical knowledge and probes the video to verify its hypotheses, achieving 67.62%
 accuracy and outperforming the strongest general-purpose MLLM by 10.3%.
       <br>
-      <b><i style="color:#83a1c7;">arXiv &nbsp;</i></b>
+      <b><i style="color:#83a1c7;">arXiv (Under Review) &nbsp;</i></b>
     </div>
   </div>
 </div>
@@ -853,14 +852,14 @@ accuracy and outperforming the strongest general-purpose MLLM by 10.3%.
       </span>
     </li>
     <li>
-      <span class="pub-list-badge">arXiv</span>
+      <span class="pub-list-badge">arXiv · Under Review</span>
       <span class="pub-list-title">AIMPACT: An Evidence-Grounded Multi-Agent Framework for Automated Presentation Assessment</span><br>
       <span class="pub-list-authors">
         <span class="au-me">Qifan Liang</span><sup class="eq-contrib">*</sup>, N Ang<sup class="eq-contrib">*</sup>, Z Wang, S Luan, B Yuen, <span class="au-corr">Ye Wang<sup>†</sup></span>.
       </span>
     </li>
     <li>
-      <span class="pub-list-badge">arXiv</span>
+      <span class="pub-list-badge">arXiv · Under Review</span>
       <span class="pub-list-title">Towards Higher-Level Surgical Intelligence: A Comprehensive Benchmark and Multi-Agent Framework for Surgical Intent Understanding</span><br>
       <span class="pub-list-authors">
         P Hao, S Li, Y Li, …, J Hao, <span class="au-me">Qifan Liang</span>, Z Kou, …, Yixuan Yuan, <span class="au-corr">L Zhu<sup>†</sup></span>.
