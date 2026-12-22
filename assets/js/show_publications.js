@@ -30,7 +30,7 @@ document.addEventListener('DOMContentLoaded', () => {
   filterPublications(null, 'core');
 });
 
-// Papers under review: show a notice instead of opening a link.
+// Papers not yet released: show a notice instead of opening a link.
 document.addEventListener('click', (event) => {
   const link = event.target.closest('.pub-review-link');
   if (!link) return;
@@ -42,7 +42,7 @@ document.addEventListener('click', (event) => {
     toast.className = 'pub-review-toast';
     toast.setAttribute('role', 'status');
     toast.setAttribute('aria-live', 'polite');
-    toast.textContent = 'This paper is currently under review and will be released after acceptance.';
+    toast.textContent = 'The paper is being prepared for release. Coming soon!';
     document.body.appendChild(toast);
   }
 

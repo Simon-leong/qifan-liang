@@ -492,7 +492,7 @@ redirect_from:
         line-height: 1.55;
     }
 
-    /* ===== "Under review" notice for unreleased papers ===== */
+    /* ===== "Coming soon" notice for unreleased papers ===== */
     .pub-review-toast {
         position: fixed;
         left: 50%;
@@ -686,7 +686,7 @@ My long-term goal is **seamless interaction between physical humans and digital 
       A unified dataset and benchmark suite for all-in-one surgical video restoration: a 44K-frame paired training set synthesized from the physical formation of each degradation, a 10K-frame real-world test set covering 6 surgery types and 10 organs, and a benchmark of 15 restoration methods that provides a practical foundation for future surgical restoration.
       <br>
       <b><i style="color:#83a1c7;">ICLR 2027 &nbsp;</i></b>
-      <a href="https://drive.google.com/file/d/1hOb0AaA2N4gY2SaSs5oJ39dg26oidp9Z/view?usp=sharing" target="_blank"><em>[paper]</em></a>
+      <a href="#" class="pub-review-link" role="button"><em>[paper]</em></a>
       <a href="https://simon-leong.github.io/SurgOmni_website/" target="_blank"><em>[website]</em></a>
     </div>
   </div>
@@ -819,7 +819,7 @@ accuracy and outperforming the strongest general-purpose MLLM by 10.3%.
         <span class="au-me">Qifan Liang</span><sup class="eq-contrib">*</sup>, J Lyu<sup class="eq-contrib">*</sup>, J Li<sup class="eq-contrib">*</sup>, S Li<sup class="eq-contrib">*</sup>, …, J Hao, <span class="au-corr">Zhen Han<sup>†</sup></span>, Yixuan Yuan, Zhongyuan Wang.
       </span>
       <span class="pub-list-links">
-        <a href="https://drive.google.com/file/d/1hOb0AaA2N4gY2SaSs5oJ39dg26oidp9Z/view?usp=sharing" target="_blank">[paper]</a>
+        <a href="#" class="pub-review-link" role="button">[paper]</a>
         <a href="https://simon-leong.github.io/SurgOmni_website/" target="_blank">[website]</a>
       </span>
     </li>
